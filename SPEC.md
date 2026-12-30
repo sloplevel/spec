@@ -48,3 +48,10 @@ All listed criteria for a classification must be satisfied.
 - **Substantive authorship:** Partially or entirely LLM
 - **Human understanding:** Absent
 - **Human validation:** Present
+
+### Slop-Level 5 - End-to-end LLM execution
+
+- **LLM involvement:** Present
+- **Substantive authorship:** Partially or entirely LLM
+- **Human understanding:** Absent
+- **Human validation:** Absent

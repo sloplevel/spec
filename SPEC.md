@@ -41,3 +41,10 @@ All listed criteria for a classification must be satisfied.
 - **Substantive authorship:** Exclusively LLM
 - **Human understanding:** Present
 - **Human validation:** Present
+
+### Slop-Level 4 - LLM-led, human-approved
+
+- **LLM involvement:** Present
+- **Substantive authorship:** Partially or entirely LLM
+- **Human understanding:** Absent
+- **Human validation:** Present

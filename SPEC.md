@@ -34,3 +34,10 @@ All listed criteria for a classification must be satisfied.
 - **Substantive authorship:** Shared between humans and LLMs
 - **Human understanding:** Present
 - **Human validation:** Present
+
+### Slop-Level 3 - LLM-authored, human-owned
+
+- **LLM involvement:** Present
+- **Substantive authorship:** Exclusively LLM
+- **Human understanding:** Present
+- **Human validation:** Present

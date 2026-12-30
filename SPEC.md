@@ -13,3 +13,10 @@
 ## Classification criteria
 
 All listed criteria for a classification must be satisfied.
+
+### Slop-Level 0 - No LLM involvement whatsoever
+
+- **LLM involvement:** None
+- **Substantive authorship:** Exclusively human
+- **Human understanding:** Present
+- **Human validation:** Present

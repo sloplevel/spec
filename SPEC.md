@@ -20,3 +20,10 @@ All listed criteria for a classification must be satisfied.
 - **Substantive authorship:** Exclusively human
 - **Human understanding:** Present
 - **Human validation:** Present
+
+### Slop-Level 1 - Human-authored, LLM-assisted
+
+- **LLM involvement:** Present
+- **Substantive authorship:** Exclusively human
+- **Human understanding:** Present
+- **Human validation:** Present

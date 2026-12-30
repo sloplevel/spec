@@ -1,0 +1,15 @@
+# Slop-Level Specification (v1)
+
+## Definitions
+
+- **LLM involvement:** Any use of an LLM in producing the work, including discussion, ideation, research, planning, implementation, debugging, testing, or review, regardless of whether its output was incorporated.
+
+- **Substantive authorship:** The origination of decisions that materially affect the design, implementation, or behavior of the work. Mechanical transformations and trivial completions do not constitute substantive authorship.
+
+- **Human understanding:** The ability to independently explain, justify, and defend the substantive design and implementation decisions underlying the work.
+
+- **Human validation:** The independent evaluation and acceptance of the resulting work against its intended requirements. The work may be evaluated as a black box. Delegating validation entirely to an LLM does not constitute human validation.
+
+## Classification criteria
+
+All listed criteria for a classification must be satisfied.
